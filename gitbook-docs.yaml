@@ -6,6 +6,7 @@ site:
       key: section-2
       title: Home
       path: home
+      description: ""
       default: true
       children:
         - type: space
@@ -33,7 +34,7 @@ site:
           key: space-2
           title: 🇫🇷
           path: francais
-          condition: visitor.region === 'ireland'
+          condition: visitor.region === 'spain'
           content:
             directory: ./docs/francais
             language: fr
