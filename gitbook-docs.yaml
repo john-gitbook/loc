@@ -25,7 +25,7 @@ site:
           title: 🇺🇸
           path: docs
           default: true
-          condition: visitor.region === 'spain'
+          condition: visitor.region === 'ireland'
           content:
             directory: ./docs
             language: en
