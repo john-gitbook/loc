@@ -33,3 +33,16 @@ site:
           content:
             directory: ./docs/deutsch
             language: de
+    - type: section
+      key: section-2
+      title: Home
+      path: home
+      children:
+        - type: space
+          key: space-4
+          title: Home
+          path: home
+          default: true
+          draft: true
+          content:
+            directory: null
