@@ -8,3 +8,4 @@ Use the sidebar to find what you need, or start with the [Getting started](getti
 
 [hello world](https://google.com/)
 
+<a href="https://google.com/" class="button primary">Link to external site</a>
