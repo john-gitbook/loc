@@ -84,12 +84,13 @@ site:
             directory: null
     - type: section
       key: section-6
-      title: Team 3
+      title: Team 3 454355654675677587686867868
       path: team-3
+      description: ""
       children:
         - type: space
           key: space-8
-          title: Team 3
+          title: Team 3 454355654675677587686867868
           path: team-3
           default: true
           content:
@@ -97,12 +98,13 @@ site:
             language: en
     - type: section
       key: section-7
-      title: Product Docs
+      title: Product Docs 123445567878679689689789789
       path: product-docs
+      description: ""
       children:
         - type: space
           key: space-9
-          title: Product Docs
+          title: Product Docs 123445567878679689689789789
           path: product-docs
           default: true
           content:
