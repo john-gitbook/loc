@@ -48,12 +48,13 @@ site:
             language: de
     - type: section
       key: section-3
-      title: Editor Guide
+      title: Editor Guide 7687687568768768768768768
       path: editor-guide
+      description: ""
       children:
         - type: space
           key: space-5
-          title: Editor Guide
+          title: Editor Guide 7687687568768768768768768
           path: editor-guide
           default: true
           content:
