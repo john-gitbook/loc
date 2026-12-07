@@ -60,12 +60,13 @@ site:
             directory: null
     - type: section
       key: section-4
-      title: API Reference
+      title: API Reference 543545345435
       path: api-reference
+      description: ""
       children:
         - type: space
           key: space-6
-          title: API Reference
+          title: API Reference 543545345435
           path: api-reference
           default: true
           content:
