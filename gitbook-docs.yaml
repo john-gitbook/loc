@@ -46,3 +46,15 @@ site:
           content:
             directory: ./docs/deutsch
             language: de
+    - type: section
+      key: section-3
+      title: Editor Guide
+      path: editor-guide
+      children:
+        - type: space
+          key: space-5
+          title: Editor Guide
+          path: editor-guide
+          default: true
+          content:
+            directory: null
