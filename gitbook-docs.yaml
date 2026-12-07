@@ -68,6 +68,17 @@ site:
           title: API Reference
           path: api-reference
           default: true
-          draft: true
           content:
             directory: ./api-reference
+    - type: section
+      key: section-5
+      title: Home
+      path: home-1
+      children:
+        - type: space
+          key: space-7
+          title: Home
+          path: home
+          default: true
+          content:
+            directory: null
