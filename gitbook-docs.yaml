@@ -82,3 +82,17 @@ site:
           default: true
           content:
             directory: null
+    - type: section
+      key: section-6
+      title: Team 3
+      path: team-3
+      children:
+        - type: space
+          key: space-8
+          title: Team 3
+          path: team-3
+          default: true
+          draft: true
+          content:
+            directory: ./team-3
+            language: en
