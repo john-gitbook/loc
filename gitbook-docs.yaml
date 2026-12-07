@@ -16,11 +16,11 @@ site:
           default: true
           content:
             directory: null
+            language: en
         - type: space
           key: space-11
           title: docs 🇫🇷
           path: docs
-          draft: true
           content:
             directory: ./home/docs
     - type: section
@@ -92,6 +92,7 @@ site:
           default: true
           content:
             directory: null
+            language: en
     - type: section
       key: section-6
       title: Team 3 454355654675677587686867868
